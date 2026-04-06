@@ -8,9 +8,6 @@ The system implements role-based access control to manage user permissions effec
 - Full control over all system features  
 - Can manage users, quizzes, leaderboard data, and content  
 
-**Login Credentials (Testing):**  
-Username: varune  
-Password: varune  
 
 ---
 
@@ -20,9 +17,6 @@ Password: varune
 - Comment on blog posts  
 - Submit quiz ideas  
 
-**Login Credentials (Testing):**  
-Username: player  
-Password: player  
 
 ---
 
@@ -31,9 +25,6 @@ Password: player
 - Edits and updates quizzes  
 - Reviews and removes flagged comments  
 
-**Login Credentials (Testing):**  
-Username: quizmaster_test  
-Password: quizmaster  
 
 ---
 
