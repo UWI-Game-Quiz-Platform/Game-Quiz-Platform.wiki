@@ -8,7 +8,6 @@ The development of the Game Quiz Platform was carried out by a team of three mem
 
 - Developed the **Leaderboard Plugin**  
 - Implemented the **quiz filtering and ranking system**  
-- Contributed to **profile dashboard functionality**  
 
 Varune focused on performance tracking and ranking mechanisms, ensuring accurate and dynamic leaderboard updates.
 
@@ -19,6 +18,7 @@ Varune focused on performance tracking and ranking mechanisms, ensuring accurate
 - Contributed to the **Blog & Insights plugin**  
 - Implemented **comment functionality**  
 - Developed the **Quiz Ideas feature**  
+- Developed the **Profile Dashboard functionality**  
 - Created multiple quizzes  
 
 Josiah focused on user engagement features, including content creation, interaction systems, and community-driven functionality.
